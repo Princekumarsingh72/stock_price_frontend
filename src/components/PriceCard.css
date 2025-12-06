@@ -1,0 +1,29 @@
+
+.card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  transition: 0.3s;
+  background: white;
+}
+
+/* BUY selected card – green highlight */
+.buy-selected {
+  border-color: #2ecc71;
+  background: #6f91a2;
+  color: #fdecea;
+  transform: scale(1.05);
+}
+
+
+/* SELL selected card – red highlight */
+.sell-selected {
+  border-color: #e74c3c;
+  background: #ac8245;
+  color: #fdecea;
+  transform: scale(1.05);
+}

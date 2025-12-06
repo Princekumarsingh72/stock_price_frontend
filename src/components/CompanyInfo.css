@@ -1,0 +1,359 @@
+.nse-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+/* Card Styling */
+.fundamentals-card,
+.graph-card,
+.about-card,
+.donut-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #eee;
+}
+.fundamentals-card,.graph-card{
+ border: 2px solid goldenrod;
+}
+/* Section Titles */
+.section-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 15px;
+ 
+}
+
+/* Fundamentals Grid */
+.fundamentals-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.item .label {
+  font-size: 14px;
+  color: #cdb15e;
+}
+
+.item .value {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* Graph */
+.graph-img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Tabs */
+.tab-container {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 15px;
+  margin-top: -5px;
+  margin-bottom: 20px;
+}
+
+.tab-btn {
+  padding: 10px 25px;
+  background: #d1a33c;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tab-btn:hover {
+  background: #b48a2f;
+}
+
+/* About Section */
+.about-card h3 {
+  margin-top: 15px;
+  font-weight: 700;
+}
+
+.about-card p {
+  margin-top: 10px;
+  line-height: 1.8;
+}
+
+/* Donut Chart */
+.donut-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.donut-img {
+  width: 80%;
+}
+
+/* ================== RESPONSIVE ================== */
+
+@media (max-width: 992px) {
+  .nse-container {
+    grid-template-columns: 1fr;
+  }
+
+  .fundamentals-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .fundamentals-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tab-container {
+    flex-wrap: wrap;
+    justify-content: center;
+    border-bottom: 10px solid rgb(255, 251, 0);
+    
+  }
+  
+  .tab-btn {
+    width: 48%;
+    margin-bottom: 8px;
+  }
+
+  .donut-img {
+    width: 100%;
+  }
+}
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #fff;
+  padding: 20px;
+}
+
+/* Main Layout Grid */
+.container {
+
+  display: grid;
+  /* grid-template-columns: 2fr 1fr; */
+  gap: 20px;
+}
+
+/* Left Section */
+.left {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+
+}
+
+.left h2, .left h3 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.left p, .left ul {
+  margin-bottom: 15px;
+}
+
+/* Right Section */
+.right {
+  background: #a87918;
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+}
+
+/* Chart Placeholder */
+.graph-box {
+  background: white;
+  border-radius: 12px;
+  padding: 10px;
+  text-align: center;
+  margin-bottom: 20px;
+  color: black;
+}
+
+.circle {
+  width: 150px;
+  height: 150px;
+  background: gold;
+  border-radius: 50%;
+  margin: 10px auto;
+}
+
+/* Button List */
+.button-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.button-list button {
+  padding: 12px;
+  background: rgb(239, 176, 2);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* .button-list button:hover {
+  background: #ffe9b5;
+} */
+
+/* Responsive Table */
+.grid-table {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid #ccc;
+  margin-bottom: 20px;
+}
+
+.grid-table div {
+  border-bottom: 1px solid #ccc;
+  padding: 10px;
+}
+
+.grid-table div:nth-child(odd) {
+  background: #f7f7f7;
+  font-weight: bold;
+}
+
+/* Mobile Responsive */
+@media(max-width: 850px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .right {
+    order: -1; /* move the right section above */
+  }
+
+  .circle {
+    width: 120px;
+    height: 120px;
+  }
+}
+
+
+/* CARD DESIGN */
+.financial-card {
+  background: #ffffff;
+  padding: 30px 20px;
+  margin: 20px auto;
+  width: 90%;
+  max-width: 500px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* TITLE */
+.financial-card h3 {
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #000;
+}
+.recent-news-card{
+  color: #a87918;
+  background: #ffffff;
+  padding: 30px 20px;
+  margin: 20px auto;
+  width: 90%;
+  max-width: 500px;
+
+  border-radius: 20px;
+  text-align: center;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.recent-news-card span{
+  color: #000;
+}
+
+/* DOWNLOAD BUTTON */
+.download-btn {
+  background: #d19b00;
+  border: none;
+  padding: 12px 35px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  margin: 0 auto;
+}
+
+/* PDF ICON */
+.download-btn i {
+  font-size: 18px;
+}
+
+.section {
+  margin-bottom: 40px;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.styled-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.styled-table th {
+  background: #c69800; /* golden header shade */
+  color: white;
+  padding: 10px;
+  border: 1px solid #000;
+  text-align: left;
+  font-weight: bold;
+}
+
+.styled-table td {
+  padding: 10px;
+  border: 1px solid #000;
+  background: white;
+}
+
+p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+ul {
+  margin-bottom: 20px;
+}
+
+h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 5px;
+  margin-top: 20px;
+}
+

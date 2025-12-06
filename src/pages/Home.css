@@ -1,0 +1,22 @@
+.layout {
+  display: flex;
+  gap: 20px;
+  padding: 40px;
+}
+
+/* left is big, right is form */
+.left {
+  flex: 3;
+}
+
+.right {
+  flex: 1;
+}
+
+/* Mobile */
+@media (max-width: 900px) {
+  .layout {
+    flex-direction: column;
+    padding: 20px;
+  }
+}
